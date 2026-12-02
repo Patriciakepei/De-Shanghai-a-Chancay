@@ -5,3 +5,8 @@ Segunda etapa del proceso de Chancay a Shanghai para estudiar percepciones e im�
 1. Agencia Xinhua
 2. Diario El Pueblo
 3. China Daily
+
+## Marcos teóricos
+1. Narativas estratégicas
+2. Iniciativas chinas
+3. Conceptos paralelos
